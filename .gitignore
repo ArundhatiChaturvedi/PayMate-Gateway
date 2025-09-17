@@ -1,0 +1,21 @@
+﻿# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# SQLite DB (local)
+transactions.db
+backend/transactions.db
+
+# Node
+frontend/node_modules/
+build/
+
+# Env files
+.env
+
+# OS / Editor
+.DS_Store
+.vscode/
